@@ -13,3 +13,7 @@ Dự án Khai thác dữ liệu xác định vị trí phòng trong nhà dựa t
 - [01 - EDA & Visualization](https://colab.research.google.com/github/trongphuc05/data-mining-wifi-localization/blob/main/notebooks/01_eda_visualization.ipynb)
 - [02 - Classification Models](https://colab.research.google.com/github/trongphuc05/data-mining-wifi-localization/blob/main/notebooks/02_classification_models.ipynb)
 - [03 - Clustering Evaluation](https://colab.research.google.com/github/trongphuc05/data-mining-wifi-localization/blob/main/notebooks/03_clustering_evaluation.ipynb)
+
+## Liên kết nhanh của Nhóm 4
+- **Jira Board (Quản lý tiến độ):** [Mở Jira Project KTDL](https://ut-team-bqoww1pp.atlassian.net/jira/software/projects/KTDL/boards/43/timeline)
+- **Google Drive (Dữ liệu, Báo cáo & Slide):** [Mở thư mục Drive Nhóm 4](https://drive.google.com/drive/folders/1vn4lWCQKN4zEb5hI39fk0Eh40gbPTkRO?usp=sharing)
