@@ -9,6 +9,17 @@ Dự án Khai thác dữ liệu xác định vị trí phòng trong nhà dựa t
 - `notebooks/`: Các notebook thực nghiệm theo từng giai đoạn
 - `reports/figures/`: Biểu đồ xuất ra để làm báo cáo/slide
 
+## Chuẩn bị dữ liệu
+Chạy lệnh sau từ thư mục gốc để kiểm tra các sheet, đọc sheet `wifi_localization`
+và tạo CSV chuẩn từ file Excel:
+
+```bash
+python -m src.prepare_data
+```
+
+Lệnh xuất `data/processed/wifi_localization.csv` với 2.000 dòng, 8 cột
+(`Wifi1`-`Wifi7`, `Room`) và không thêm cột index.
+
 ## Mở nhanh trên Google Colab
 - [01 - EDA & Visualization](https://colab.research.google.com/github/trongphuc05/data-mining-wifi-localization/blob/main/notebooks/01_eda_visualization.ipynb)
 - [02 - Classification Models](https://colab.research.google.com/github/trongphuc05/data-mining-wifi-localization/blob/main/notebooks/02_classification_models.ipynb)
